@@ -6,6 +6,7 @@ SPECTER is an AI-powered legal assistant for Indian law. It provides a Streamlit
 - Generate FIR PDFs
 - Generate Rental Agreements
 - Generate Consumer Complaints
+<img width="967" height="773" alt="image" src="https://github.com/user-attachments/assets/f6907f09-3dcc-4735-87d1-a52c7b9ebbef" />
 
 The app uses local legal documents for retrieval and a model served via Groq for generation.
 
@@ -24,8 +25,8 @@ The app uses local legal documents for retrieval and a model served via Groq for
 ## Setup
 1. Clone and enter the project
    ```bash
-   git clone https://github.com/Soumyadubeyyy/SPECTER.git
-   cd SPECTER
+   git clone https://github.com/Soumyadubeyyy/Specter.git
+   cd Specter
    ```
 2. (Optional) Create a virtual environment
    ```bash
