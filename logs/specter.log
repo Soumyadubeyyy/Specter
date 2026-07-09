@@ -1,0 +1,20 @@
+2026-07-09 23:33:19,663 - specter - WARNING - Vector store not found at data/vector_store, creating new one...
+2026-07-09 23:33:19,669 - specter - ERROR - Error creating new vector store: No module named 'langchain.schema'
+2026-07-09 23:34:19,185 - specter - INFO - Retrieved 1 candidate documents
+2026-07-09 23:34:19,189 - specter - INFO - Document score: 1.379419207572937
+2026-07-09 23:34:19,189 - specter - INFO - --------------------------------------------------------------------------------
+2026-07-09 23:34:19,189 - specter - INFO - Document 1 - Score: 1.3794
+2026-07-09 23:34:19,190 - specter - INFO - Content: Legal assistance not available
+2026-07-09 23:34:19,190 - specter - INFO - --------------------------------------------------------------------------------
+2026-07-09 23:34:19,190 - specter - INFO - 
+Final processed documents:
+2026-07-09 23:34:19,191 - specter - INFO - Top Doc 1:
+2026-07-09 23:34:19,191 - specter - INFO - Legal assistance not available
+2026-07-09 23:34:19,191 - specter - INFO - --------------------------------------------------------------------------------
+2026-07-09 23:34:19,191 - specter - INFO - Retrieved 1 documents for query: what are my rights if i'm arrested?
+2026-07-09 23:34:19,192 - specter - INFO - Final context length: 30 characters
+2026-07-09 23:34:19,192 - specter - INFO - Retrieved context length: 30
+2026-07-09 23:34:19,192 - specter - INFO - Retrieved context for debugging:
+2026-07-09 23:34:19,193 - specter - INFO - ================================================================================
+2026-07-09 23:34:19,193 - specter - INFO - Legal assistance not available
+2026-07-09 23:34:19,193 - specter - INFO - ================================================================================

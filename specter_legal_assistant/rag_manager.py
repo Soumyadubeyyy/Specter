@@ -1,4 +1,4 @@
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 try:
     from langchain_huggingface import HuggingFaceEmbeddings
 except ImportError:
@@ -9,7 +9,7 @@ import os
 from .config import settings
 from .logger import logger
 import logging
-from langchain.schema import Document
+from langchain_core.documents import Document
 from typing import List
 import hashlib
 
@@ -55,7 +55,7 @@ class RAGManager:
     def _create_new_vector_store(self):
         """Create a new vector store from legal documents."""
         try:
-            from langchain.schema import Document
+            from langchain_core.documents import Document
             import json
             
             # Load legal documents
@@ -152,7 +152,7 @@ class RAGManager:
     def update_vector_store_with_new_files(self):
         """Update the vector store with any new files in the legal_docs directory."""
         try:
-            from langchain.schema import Document
+            from langchain_core.documents import Document
             import json
             
             # Load legal documents
